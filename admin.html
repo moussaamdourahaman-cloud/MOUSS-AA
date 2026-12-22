@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOUSS-AA | إدارة الشركة</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f1f5f9;color:#172033}
+header{background:#10243d;color:white;padding:25px;text-align:center}
+header h1{margin:0;color:#fbbf24}
+header p{margin:10px 0}
+main{max-width:1100px;margin:auto;padding:20px}
+.owner{background:#fff7dc;border-right:5px solid #eab308;padding:20px;border-radius:12px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:white;border-radius:15px;padding:22px;box-shadow:0 4px 15px #0001}
+.avatar{font-size:48px;text-align:center}
+h2{text-align:center;color:#10243d}
+.role{text-align:center;color:#64748b}
+ul{line-height:2}
+textarea{width:100%;min-height:85px;padding:12px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;resize:vertical}
+button{background:#1769aa;color:white;border:0;border-radius:8px;padding:11px 15px;font:inherit;cursor:pointer;margin-top:10px}
+button:hover{background:#104c80}
+button:focus-visible,textarea:focus-visible{outline:3px solid #f59e0b}
+.task{background:#eff6ff;border-radius:8px;padding:10px;margin-top:10px;overflow-wrap:anywhere}
+.task.done{background:#dcfce7}
+.task button{font-size:13px;margin-left:6px}
+.small{font-size:13px;color:#64748b}
+.notice{background:#e0f2fe;padding:16px;border-radius:10px;margin-top:22px}
+footer{text-align:center;padding:25px;color:#64748b}
+</style>
+</head>
+<body>
+<header>
+<h1>🏗️ MOUSS-AA</h1>
+<p>لوحة إدارة الشركة والموظفين الافتراضيين</p>
+<p>🇪🇸 إسبانيا</p>
+</header>
+
+<main>
+<section class="owner">
+<h2>👑 موسى | المدير العام</h2>
+<p>مرحبًا بك في لوحة إدارة شركتك.</p>
+<p>يمكنك توزيع المهام على فريقك ومتابعة إنجازها.</p>
+</section>
+
+<div class="grid" id="team"></div>
+
+<section class="notice">
+<strong>🤖 حالة الموظفين: غير متصلين بخدمة ذكاء اصطناعي</strong>
+<p>هذه النسخة لتنظيم المهام فقط. لن ينفذ الموظفون المهام تلقائيًا حتى نربطهم بخدمة ذكاء اصطناعي آمنة.</p>
+<p
